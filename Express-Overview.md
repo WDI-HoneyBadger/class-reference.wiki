@@ -13,6 +13,8 @@
 
 ## What is the Router?
 
+### > How do we set up routes?
+
 ## What is MVC?
 
 ## What Does a Model Do?
