@@ -44,16 +44,25 @@ Simply put - a server serves data!  The data can anything from a raw javascript 
 When we write our own servers we are building instructions for how we want to handle the url.  Like, "hey computer, when a user goes to `/dogs` we want to get all the dogs from our database and send them to the user".
 
 ## What are the request and response objects?
-When a client goes to a URL they are sending a "request" to a server.  The request is basically a piece of data that says "I want to get data from ___ url from ___ IP address blah blah blah".  Or for a POST request: "I want to send ____ data to ___ url to be written into their db".  This data is received by express as a big javascript object!  We can then access some data from the request like the parameter of the url in `req.params`.  Or we can access data from a form by accessing `req.body`.  In order for our server to work, a big part of it is getting the data we need from the request object send by the client!
+When a user goes to a url they send a "request" to a server.  The request is a javascript object called the "request object" that contains information about what the user wants to do with the url.
 
-The response object is the data that the server sends back to the client, which is a similar-looking object.
-
+The server receives this request object and builds a response object to send back to the user.
 
 ## What does Express do?
-
+Express is the library we use to make servers.  It has a lot of functionality to it, but it's primarily used for it's router.  The express router is what we configure to handle different URL's (or "routes").
 
 ## What is the Router?
-### > How do we set up routes?
+Routes tell our app what to do when a request is made to a certain path. The basic structure of a route is as follows:
+
+```javascript
+app.method('/path', function(req, res) {
+    res.send('Hello world!');
+});
+```
+where "method" is the type of request, like `GET`, `POST`, `PUT`, `DELETE`.  It takes a string and a callback.  The string is the url that we are configuring.  For example if we want to configure the The callback takes two arguments, req and res.
+* req stands for the request object received from the browser
+* res stands for the response object that will be sent back to the browser.
+Within the callback, we access a method on the response object in order to send 'Hello world!'.
 
 
 
