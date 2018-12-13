@@ -33,11 +33,11 @@ Node comes with the Node Package Manager built into it.  NPM lets us easily inst
 
 
 ### > What's Up With `npm init`, `npm install`, `npm install --save package1 package2 package3`, `node-modules`?
-*`npm init`:  creates the package.json file.
-*`package.json`: The package.json file is a file that we create when we run `npm init`.  This file stores high-level information about the application like version number, github url, description, etc.  Additionally, the package.json stores information about the dependencies (libraries) that are used in the app (like express, mustache, body-parser, etc).
-*`npm install --save package1 package2 package3`: this installs all of the packages!  This will install them in the `node-modules` directory.  Additionally, the `--save` means that we are changing the `package.json` and updating it with a list of the packages used in this project.  We use this command when we are setting up a new project.
-*`npm install`: this command looks at the list in the `package.json` file and installs the list of libraries in there.  We typically use `npm install` (with no --save) for projects that are already done and need the libraries installed.
-*`node-modules`: a special place in the app where the code for the packages lives.  For example, ALL of the express library lives in a directory in the `node-modules` directory.  Same for `body-parser`, `pg-promise`, etc.  We NEVER TOUCH THESE FILES.
+* `npm init`:  creates the package.json file.
+* `package.json`: The package.json file is a file that we create when we run `npm init`.  This file stores high-level information about the application like version number, github url, description, etc.  Additionally, the package.json stores information about the dependencies (libraries) that are used in the app (like express, mustache, body-parser, etc).
+* `npm install --save package1 package2 package3`: this installs all of the packages!  This will install them in the `node-modules` directory.  Additionally, the `--save` means that we are changing the `package.json` and updating it with a list of the packages used in this project.  We use this command when we are setting up a new project.
+* `npm install`: this command looks at the list in the `package.json` file and installs the list of libraries in there.  We typically use `npm install` (with no --save) for projects that are already done and need the libraries installed.
+* `node-modules`: a special place in the app where the code for the packages lives.  For example, ALL of the express library lives in a directory in the `node-modules` directory.  Same for `body-parser`, `pg-promise`, etc.  We NEVER TOUCH THESE FILES.
 
 ## What Does a Server Do?
 Simply put - a server serves data!  The data can anything from a raw javascript object, to text, to a full html page.  For us, we are using express to serve html pages that have data inside.
