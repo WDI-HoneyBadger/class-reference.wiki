@@ -29,7 +29,6 @@ Now
 ### > NPM:
 Node comes with the Node Package Manager built into it.  NPM lets us easily install libraries (or "packages") from a massive collection of packages. You can find all of NPM's packages on their website: [](https://www.npmjs.com/).  We use NPM to install all of the "dependencies" (a fancy word for "libraries we need") we need for our app.  For example you can find express on npm [here](https://www.npmjs.com/search?q=express), as well as [body-parser](https://www.npmjs.com/package/body-parser), [pg-promise](https://www.npmjs.com/package/pg-promise), [mustache-express[(https://www.npmjs.com/search?q=mustache-express), etc.
 
-### > 
 
 
 ### > What's Up With `npm init`, `npm install`, `npm install --save package1 package2 package3`, `node-modules`?
